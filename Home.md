@@ -2,7 +2,7 @@
 
 Welcome to the official documentation for **`initphp/cache`** — a small,
 [PSR-16 (Simple Cache)](https://www.php-fig.org/psr/psr-16/) caching library for
-**PHP 8.0+** with interchangeable handlers for the filesystem, PDO databases,
+**PHP 8.2+** with interchangeable handlers for the filesystem, PDO databases,
 Redis, Memcache(d) and WinCache.
 
 ```bash
@@ -96,7 +96,7 @@ so you can develop against the [File](File-Handler) handler and switch to
 ## Package metadata
 
 - **License**: MIT
-- **Minimum PHP**: 8.0
+- **Minimum PHP**: 8.2
 - **Runtime dependencies**: [`psr/simple-cache`](https://packagist.org/packages/psr/simple-cache) `^3.0`
 - **Required extensions**: none for the [File](File-Handler) handler; one per backend otherwise
 - **Packagist**: [`initphp/cache`](https://packagist.org/packages/initphp/cache)

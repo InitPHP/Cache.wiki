@@ -9,7 +9,7 @@ its own PHP extension.
 
 | Requirement | Notes |
 | --- | --- |
-| **PHP `>= 8.0`** | The code uses `declare(strict_types=1)`, `mixed`, and union types. |
+| **PHP `>= 8.2`** | The code uses `declare(strict_types=1)`, `mixed`, and union types. |
 | [`psr/simple-cache`](https://packagist.org/packages/psr/simple-cache) `^3.0` | Pulled in automatically by Composer. |
 | Composer | For installation and autoloading. |
 
@@ -24,7 +24,7 @@ its own PHP extension.
 | [WinCache](WinCache-Handler) | `ext-wincache` — _deprecated, Windows only_ |
 
 > You only need the extension for the handler you actually use. The File handler
-> works on any PHP 8 install with no extra setup.
+> works on any supported PHP install with no extra setup.
 
 ## Install
 

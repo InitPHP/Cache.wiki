@@ -108,8 +108,8 @@ Whether the current runtime can use this handler (e.g. the extension is loaded).
 public function increment(string $key, int $offset = 1): int;
 public function decrement(string $key, int $offset = 1): int;
 ```
-Adjust an integer counter and return the **new value**. A missing/non-numeric
-item counts as `0`; the result is stored without an expiry. Identical on every
+Adjust an integer counter and return the **new value**. A missing item, or one that is not an int or float,
+counts as `0`; the result is stored without an expiry. Identical on every
 handler, **not** atomic across processes. See [Counters](Counters).
 
 ---

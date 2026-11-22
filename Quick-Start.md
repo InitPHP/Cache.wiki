@@ -95,7 +95,7 @@ $cache->setMultiple(['a' => 1, 'b' => 2, 'c' => 3], 600);
 $cache->getMultiple(['a', 'b', 'missing'], 0); // ['a'=>1, 'b'=>2, 'missing'=>0]
 $cache->deleteMultiple(['a', 'b']);
 
-// Atomic-style counters (return the new value)
+// Counters (return the new value; not atomic)
 $cache->increment('views');     // 1
 $cache->increment('views', 5);  // 6
 $cache->decrement('views', 2);  // 4

@@ -24,13 +24,13 @@ $cache->get('views');           // 7   — readable as a normal value
 
 The behaviour is the same for File, PDO, Redis, Memcache and WinCache:
 
-- A **missing or non-numeric** item is treated as `0`, so the result equals the
+- A **missing item, or one that is not an `int` or `float`,** is treated as `0`, so the result equals the
   offset:
   ```php
   $cache->increment('fresh', 5);     // 5  (was missing)
 
   $cache->set('label', 'hello');
-  $cache->increment('label', 3);     // 3  (non-numeric → reset to 0, then +3)
+  $cache->increment('label', 3);     // 3  (not an int or float → reset to 0, then +3)
   ```
 - The **new integer value is returned**.
 - The result is **stored without an expiry**. Incrementing a key that had a TTL
@@ -100,4 +100,4 @@ phpredis `INCR` + `EXPIRE`.
 
 - [Keys, TTL & Values](Keys-TTL-and-Values) — how TTLs and values behave.
 - [Recipes](Recipes) — more practical patterns.
-- [API Reference](API-Reference#increment) — the method signatures.
+- [API Reference](API-Reference#initphp-extensions) — the method signatures.

@@ -6,8 +6,8 @@
 - **You already run a database, no extra service wanted:** [PDO](PDO-Handler).
 - **Hot, shared cache across servers:** [Redis](Redis-Handler) or
   [Memcache(d)](Memcache-Handler).
-- **WinCache:** don't — it's [deprecated](WinCache-Handler) and unavailable on
-  PHP 8.
+- **WinCache:** don't — it's [deprecated](WinCache-Handler), unmaintained, and has
+  no stable release for PHP 8.
 
 See the comparison table on the [Home](Home#the-handlers-at-a-glance) page.
 

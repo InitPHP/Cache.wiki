@@ -8,7 +8,8 @@ version, handler and a minimal reproduction.
 
 **Cause:** you built a handler whose extension isn't loaded (e.g.
 [Redis](Redis-Handler) without `ext-redis`, [Memcache](Memcache-Handler) without
-`ext-memcached`/`ext-memcache`, or [WinCache](WinCache-Handler) on PHP 8).
+`ext-memcached`/`ext-memcache`, or [WinCache](WinCache-Handler) when it is not installed, which is the usual
+case on PHP 8).
 
 **Fix:** install/enable the extension, or pre-check and fall back:
 
